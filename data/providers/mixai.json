@@ -1,0 +1,14 @@
+{
+  "name": "MixAI",
+  "slug": "mixai",
+  "category": "Gateway",
+  "website": "https://imixai.xyz/",
+  "api_base_url": "https://imixai.xyz/v1",
+  "popular_models": [
+    "gpt-5.4",
+    "claude-sonnet-4-6",
+    "gemini-3.8-flash"
+  ],
+  "openai_compatible": true,
+  "notes": "Hosted gateway with OpenAI-compatible chat completions and a public catalog showing supported endpoints and pricing groups for each model."
+}
